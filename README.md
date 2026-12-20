@@ -28,7 +28,7 @@ This repository contains my configuration for a keyboard-driven Wayland desktop 
 
 ## Preview
 
-*Desktop screenshot coming soon.*
+![Niri desktop with Noctalia and Kitty] (assets/desktop.png)
 
 ## Repository structure
 
