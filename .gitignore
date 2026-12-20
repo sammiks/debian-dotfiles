@@ -1,0 +1,11 @@
+# Temporary and editor files
+*~
+*.swp
+*.swo
+.DS_Store
+
+# Local secrets and exports
+.env
+.env.*
+*-export.toml
+config-original.toml

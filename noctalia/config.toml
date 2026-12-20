@@ -1,0 +1,35 @@
+[backdrop]
+blur_intensity = 0.15
+enabled = true
+
+[bar.default]
+background_opacity = 0.5
+
+[location]
+auto_locate = false
+
+[shell]
+font_family = "JetBrains Mono"
+offline_mode = false
+settings_window_translucent = true
+
+    [shell.launcher]
+    app_grid = true
+    width = 810
+
+    [shell.panel]
+    border_width = 0.0
+    control_center_placement = "floating"
+    launcher_placement = "attached"
+    transparency_mode = "glass"
+
+[theme]
+builtin = "Catppuccin"
+community_palette = "Tokyo Night Storm"
+mode = "dark"
+shell_mode = "dark"
+source = "wallpaper"
+wallpaper_scheme = "vibrant"
+
+    [theme.templates]
+    builtin_ids = ["kitty"]

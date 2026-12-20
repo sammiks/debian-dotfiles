@@ -1,0 +1,90 @@
+input {
+    keyboard {
+        xkb {
+            layout "us,ee"
+        }
+    }
+}
+
+spawn-at-startup "noctalia"
+spawn-at-startup "perihub"
+
+binds {
+    // Applications
+    Mod+Space { spawn-sh "noctalia msg panel-toggle launcher"; }
+    Mod+Return { spawn "kitty"; }
+    Mod+F { spawn "firefox-esr"; }
+    Mod+E { spawn "thunar"; }
+
+    // Noctalia
+    Mod+S { spawn-sh "noctalia msg panel-toggle control-center"; }
+    Mod+Shift+Comma { spawn-sh "noctalia msg settings-toggle"; }
+    Alt+Tab { spawn-sh "noctalia msg window-switcher hold"; }
+
+    // Window management
+    Mod+Q { close-window; }
+    Mod+Left { focus-column-left; }
+    Mod+Right { focus-column-right; }
+    Mod+Up { focus-window-up; }
+    Mod+Down { focus-window-down; }
+    Mod+Shift+Left { move-column-left; }
+    Mod+Shift+Right { move-column-right; }
+    Mod+Shift+Up { move-column-to-monitor-up; }
+    Mod+Shift+Down { move-column-to-monitor-down; }
+    Mod+O { toggle-overview; }
+    Mod+W { maximize-column; }
+    Mod+Shift+W { fullscreen-window; }
+    Mod+Shift+Space { switch-layout "next"; }
+
+    // Workspaces
+    Mod+1 { focus-workspace 1; }
+    Mod+2 { focus-workspace 2; }
+    Mod+3 { focus-workspace 3; }
+    Mod+4 { focus-workspace 4; }
+    Mod+5 { focus-workspace 5; }
+
+    // Move windows between workspaces
+    Mod+Ctrl+1 { move-column-to-workspace 1; }
+    Mod+Ctrl+2 { move-column-to-workspace 2; }
+    Mod+Ctrl+3 { move-column-to-workspace 3; }
+    Mod+Ctrl+4 { move-column-to-workspace 4; }
+    Mod+Ctrl+5 { move-column-to-workspace 5; }
+
+    // Window sizing
+    Mod+R { switch-preset-column-width; }
+    Mod+Minus { set-column-width "-10%"; }
+    Mod+Equal { set-column-width "+10%"; }
+
+    // Session
+    Mod+Shift+E { quit; }
+}
+
+hotkey-overlay {
+    skip-at-startup;
+}
+
+// Global glass effect
+window-rule {
+    opacity 0.88
+    draw-border-with-background false
+    geometry-corner-radius 14
+    clip-to-geometry true
+
+    background-effect {
+        blur false
+        noise 0.01
+        saturation 1.3
+    }
+}
+
+// Firefox: fully opaque
+window-rule {
+    match app-id="firefox"
+    opacity 1.0
+}
+
+// FL Studio: fully opaque
+window-rule {
+    match app-id="fl64.exe"
+    opacity 1.0
+}
