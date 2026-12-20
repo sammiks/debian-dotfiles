@@ -1,7 +1,6 @@
 # Dependencies
 
-This repository contains configuration for a Niri + Noctalia desktop
-environment with Kitty as the terminal emulator.
+This repository contains configuration for a Niri + Noctalia desktop environment with Kitty as the terminal emulator.
 
 ## Core components
 
@@ -16,20 +15,22 @@ environment with Kitty as the terminal emulator.
 
 These applications are referenced by the Niri configuration:
 
-| Application | Purpose |
-|---|---|
-| Firefox ESR | Browser (`Mod+F`) |
-| Thunar | File manager (`Mod+E`) |
-| PeriHub | Started automatically with Niri |
+| Application | Purpose | Required |
+|---|---|---|
+| Firefox ESR | Browser (`Mod+F`) | Optional |
+| Thunar | File manager (`Mod+E`) | Optional |
+| PeriHub | Hardware management, started automatically with Niri | Optional |
 
-The following commands must be available:
+The following commands are used by the configuration:
 
 - `niri`
 - `noctalia`
 - `kitty`
 - `firefox-esr`
 - `thunar`
-- `perihub`
+- `perihub` (only if keeping the PeriHub startup command)
+
+If you don't use PeriHub, remove or comment out `spawn-at-startup "perihub"` in `niri/config.kdl`.
 
 ## Keyboard layouts
 
@@ -42,6 +43,6 @@ Use `Mod + Shift + Space` to cycle between them.
 
 ## Compatibility
 
-The configuration is designed around Debian 13 running
-Niri on Wayland. Other distributions may require different
-package names or installation methods.
+The configuration is designed around Debian 13 running Niri on Wayland. Other distributions may require different package names or installation methods.
+
+Some settings, including application rules and startup commands, may need adapting to your hardware and installed applications.

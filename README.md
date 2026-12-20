@@ -31,9 +31,9 @@ This repository contains my configuration for a keyboard-driven Wayland desktop 
 ![Niri desktop with Noctalia and Kitty] (assets/desktop.png)
 
 ## Repository structure
-
-```text
 debian-dotfiles/
+├── assets/
+│   └── desktop.png
 ├── docs/
 │   ├── DEPENDENCIES.md
 │   └── KEYBINDINGS.md
@@ -46,9 +46,9 @@ debian-dotfiles/
 ├── noctalia/
 │   └── config.toml
 ├── .gitignore
+├── CONTRIBUTING.md
 ├── LICENSE
 └── README.md
-```
 
 ## Dependencies
 
