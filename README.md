@@ -120,6 +120,7 @@ Restart the relevant applications or your session if necessary.
 
 - [Dependencies](docs/DEPENDENCIES.md)
 - [Keyboard shortcuts](docs/KEYBINDINGS.md)
+- [Contributing](CONTRIBUTING.md)
 
 ## Customization
 
